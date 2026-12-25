@@ -11,3 +11,8 @@ for (const box of document.querySelectorAll('input')) {
     void save({ [name]: box.checked })
   }
 }
+
+// 問目前這一頁他在不在。沒有回應，就是 Chrome 不讓套件進去的頁面，或還沒重新整理
+const [tab] = await chrome.tabs.query({ active: true, currentWindow: true })
+const here = await chrome.tabs.sendMessage(tab!.id!, 'here?').catch(() => false)
+document.querySelector<HTMLElement>('#away')!.hidden = !!here

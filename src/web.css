@@ -30,7 +30,7 @@ dialog h2 { flex: 1 }
 dialog header .btn { width: 34px; height: 32px; padding: 0 }
 .body { display: flex; flex-direction: column; overflow: auto; padding: 16px }
 .body p, .body li { text-wrap: pretty }
-.body p + p, .body ol, .body h3 + p { margin-top: 10px }
+.body p + p, .body ol, .body ol + p, .body h3 + p { margin-top: 10px }
 .body h3 { padding-bottom: 6px; border-bottom: 1px solid var(--lo); box-shadow: 0 1px var(--hi) }
 .body section + section { margin-top: 22px }
 .body ol { padding-left: 26px }

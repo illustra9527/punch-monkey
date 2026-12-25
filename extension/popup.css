@@ -1,5 +1,5 @@
 @import "../src/base.css";
-body { width: 360px; padding: 12px 14px; background: var(--face) }
+body { width: 410px; padding: 12px 14px; background: var(--face) }
 body > * + * { margin-top: 10px }
 h1 { display: flex; align-items: center; gap: 10px }
 h1 img { image-rendering: pixelated }
@@ -9,5 +9,6 @@ input:checked { background: linear-gradient(#111, #111) center / 8px 8px no-repe
 input:focus-visible { outline: 1px dotted #000; outline-offset: 2px }
 fieldset { margin: 12px 0 0; padding: 4px 12px 8px; border: 1px solid var(--lo); box-shadow: 1px 1px var(--hi), inset 1px 1px var(--hi) }
 fieldset:disabled { color: #6a6a6a }
+#away { padding: 8px 10px; background: #fff6c0; border: 1px solid #b99a2e }
 .links { display: flex; gap: 18px }
 .small { color: #3d3d3d }

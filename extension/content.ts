@@ -60,4 +60,5 @@ if (document.contentType === 'text/html') {
   document.fonts.add(new FontFace('Cubic', bytes(font)))
   void refresh()
   chrome.storage.onChanged.addListener(() => void refresh())
+  chrome.runtime.onMessage.addListener((_, __, reply) => reply(true)) // 設定視窗會問：你在這一頁嗎？
 }
