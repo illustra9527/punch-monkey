@@ -1,3 +1,5 @@
+import { loadArt } from './art'
+import sheet from './art/sheet.json'
 import { createBubble } from './bubble'
 import { play } from './stage'
 import { TALL } from './zoo'
@@ -38,6 +40,7 @@ void play(canvas, {
     document.documentElement.style.setProperty('--s', `${s}`)
     return [WORLD, s]
   },
+  show: { rocks: true, others: true, ball: true, keeper: true },
   hold: () => note,
   ahead,
   moved(at) {
@@ -50,6 +53,18 @@ void play(canvas, {
   },
 })
 
+// ---- 年表：每件事旁邊放一格パンチ，圖從動作圖裡剪出來 ----
+void loadArt().then(({ zoo }) => {
+  const { size, cols } = sheet, frames: Record<string, number[]> = sheet.frames, top = 13
+  for (const c of document.querySelectorAll<HTMLCanvasElement>('.history canvas')) {
+    const f = frames[c.dataset.pose!]![0]!
+    c.width = size
+    c.height = size - top
+    c.getContext('2d')!.drawImage(zoo, -(f % cols) * size, -Math.floor(f / cols) * size - top)
+  }
+})
+
 // ---- 視窗 ----
 for (const b of document.querySelectorAll<HTMLElement>('[data-open]')) b.onclick = () => get<HTMLDialogElement>(b.dataset.open!).showModal()
 for (const d of document.querySelectorAll('dialog')) d.onclick = (e) => { if (e.target === d || (e.target as Element).closest('[data-close]')) d.close() }
+if (location.hash === '#history') get<HTMLDialogElement>('history').showModal() // 套件的設定視窗會直接連到年表

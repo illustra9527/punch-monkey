@@ -4,7 +4,7 @@ import { createBubble } from '../src/bubble'
 import bubbleCss from '../src/bubble.css?inline'
 import font from '../src/font/bubble.woff2?inline'
 import { play } from '../src/stage'
-import { TALL } from '../src/zoo'
+import { type Show, TALL } from '../src/zoo'
 import css from './content.css?inline'
 import { load } from './settings'
 
@@ -12,7 +12,7 @@ const SCALE = 3
 let close = () => {}
 let turn = 0 // 設定連續改了好幾次時，只留最後一次
 
-function open(all: boolean) {
+function open(show: Show) {
   const host = document.createElement('punch-monkey'), root = host.attachShadow({ mode: 'closed' })
   const style = new CSSStyleSheet(), canvas = document.createElement('canvas'), sky = document.createElement('div')
   style.replaceSync(css + bubbleCss)
@@ -32,7 +32,7 @@ function open(all: boolean) {
   const width = () => document.documentElement.clientWidth
   const stop = play(canvas, {
     size: () => [Math.ceil(width() / SCALE), SCALE],
-    solo: !all,
+    show,
     shadow: 'rgb(0 0 0 / .22)',
     hold: () => note,
     moved(at) {
@@ -50,10 +50,10 @@ function open(all: boolean) {
 }
 
 async function refresh() {
-  const mine = ++turn, { on, all } = await load()
+  const mine = ++turn, { on, ...show } = await load()
   if (mine !== turn) return
   close()
-  close = on ? open(all) : () => {}
+  close = on ? open(show) : () => {}
 }
 
 if (document.contentType === 'text/html') {

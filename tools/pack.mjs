@@ -9,7 +9,7 @@ const out = resolve('dist-chrome'), zip = resolve('dist/punch-monkey-chrome.zip'
 const shared = { configFile: false, publicDir: false, logLevel: 'warn' }
 rmSync(out, { recursive: true, force: true })
 await build({ ...shared, build: { outDir: out, lib: { entry: 'extension/content.ts', formats: ['iife'], name: 'punch', fileName: () => 'content.js' } } })
-await build({ ...shared, root: 'extension', base: './', build: { outDir: out, emptyOutDir: false, rollupOptions: { input: 'extension/popup.html' } } })
+await build({ ...shared, root: 'extension', base: './', build: { outDir: out, emptyOutDir: false, modulePreload: { polyfill: false }, rollupOptions: { input: 'extension/popup.html' } } })
 const manifest = JSON.parse(readFileSync('extension/manifest.json', 'utf8'))
 manifest.version = JSON.parse(readFileSync('package.json', 'utf8')).version
 writeFileSync(`${out}/manifest.json`, JSON.stringify(manifest, null, 2) + '\n')

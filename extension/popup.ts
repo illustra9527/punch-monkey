@@ -1,14 +1,13 @@
-import { load, save } from './settings'
+import { type Settings, load, save } from './settings'
 
-const on = document.querySelector<HTMLInputElement>('#on')!
-const scene = document.querySelector<HTMLFieldSetElement>('#scene')!
-const choices = [...scene.querySelectorAll('input')]
-
+const more = document.querySelector<HTMLFieldSetElement>('#more')!
 const now = await load()
-on.checked = now.on
-scene.disabled = !now.on
-for (const c of choices) {
-  c.checked = !!c.value === now.all
-  c.onchange = () => save({ all: !!c.value })
+more.disabled = !now.on
+for (const box of document.querySelectorAll('input')) {
+  const name = box.id as keyof Settings // 每個勾選框的 id 就是設定的名字
+  box.checked = now[name]
+  box.onchange = () => {
+    if (name === 'on') more.disabled = !box.checked
+    void save({ [name]: box.checked })
+  }
 }
-on.onchange = () => { scene.disabled = !on.checked; void save({ on: on.checked }) }

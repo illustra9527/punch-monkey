@@ -1,5 +1,5 @@
 import { loadArt } from './art'
-import { TALL, createZoo } from './zoo'
+import { TALL, type Show, createZoo } from './zoo'
 
 interface Options {
   /** 畫面有幾格寬、一格放大幾倍 */
@@ -8,14 +8,14 @@ interface Options {
   hold: () => boolean
   /** パンチ在畫布上的位置（px），不在就是 undefined */
   moved: (at?: { x: number, y: number }) => void
-  solo?: boolean
+  show: Show
   shadow?: string
   /** 把時間往前撥幾毫秒，用來直接看餵食 */
   ahead?: number
 }
 
 /** 在畫布上演猿山，回傳停止的函式 */
-export async function play(canvas: HTMLCanvasElement, { size, hold, moved, solo, shadow, ahead = 0 }: Options) {
+export async function play(canvas: HTMLCanvasElement, { size, hold, moved, show, shadow, ahead = 0 }: Options) {
   const art = await loadArt(), ctx = canvas.getContext('2d')!
   const calm = matchMedia('(prefers-reduced-motion: reduce)')
   let scene: ReturnType<typeof createZoo>, cells = 0, scale = 0, before = 0, id = 0
@@ -33,7 +33,7 @@ export async function play(canvas: HTMLCanvasElement, { size, hold, moved, solo,
     canvas.height = TALL
     canvas.style.width = `${cells * scale}px`
     canvas.style.height = `${TALL * scale}px`
-    scene = createZoo(ctx, art, cells, { solo, shadow })
+    scene = createZoo(ctx, art, cells, show, shadow)
     step(0)
   }
   function loop(now: number) {

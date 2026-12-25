@@ -35,6 +35,7 @@
   </div>
   <nav class="bar bevel">
     <button class="btn" data-open="install">裝起來</button>
+    <button class="btn" data-open="history">年表</button>
     <button class="btn" data-open="about">關於</button>
   </nav>
 
@@ -43,7 +44,7 @@
     <div class="body">
       <section class="pc">
         <h3>電腦的 Chrome</h3>
-        <p>裝好後，パンチ會在你打開的每個網頁底部走動。Windows 和 Mac 都可以用。</p>
+        <p>裝好後，パンチ會在你打開的每個網頁底部走動。Windows 和 Mac 都可以用。只在你的電腦上執行，不收集任何使用者資料。</p>
         <p><a class="btn" href="./punch-monkey-chrome.zip" download>下載 Chrome 套件</a></p>
         <ol>
           <li>把下載的檔案解壓縮。資料夾之後不能刪，找個固定的地方放。</li>
@@ -62,12 +63,85 @@
     </div>
   </dialog>
 
+  <dialog class="bevel" id="history" aria-labelledby="history-title">
+    <header><h2 id="history-title">パンチ的年表</h2><button class="btn" data-close aria-label="關閉">×</button></header>
+    <div class="body">
+      <ol class="history">
+        <li>
+          <canvas data-pose="phug" aria-hidden="true"></canvas>
+          <div>
+            <h3><time datetime="2025-07-26">2025.7.26</time>出生</h3>
+            <p>在日本的市川市動植物園出生，是男生。媽媽沒辦法照顧他，隔天起由飼育員養大。園方準備了幾隻娃娃代替媽媽，他選了橘色的紅毛猩猩。</p>
+          </div>
+        </li>
+        <li>
+          <canvas data-pose="pdrag" aria-hidden="true"></canvas>
+          <div>
+            <h3><time datetime="2026-01-19">2026.1.19</time>搬進猴山</h3>
+            <p>開始和其他猴子一起生活，娃娃也一起帶去。</p>
+          </div>
+        </li>
+        <li>
+          <canvas data-pose="pbox" aria-hidden="true"></canvas>
+          <div>
+            <h3><time datetime="2026-02-05">2026.2.5</time>大家認識他了</h3>
+            <p>園方在 X 介紹這隻帶著娃娃的小猴子，照片和影片很快傳到世界各地。</p>
+          </div>
+        </li>
+        <li>
+          <canvas data-pose="pbranch" aria-hidden="true"></canvas>
+          <div>
+            <h3><time datetime="2026-03-16">2026.3.16</time>#がんばれパンチ</h3>
+            <p>各國都有人想幫忙，園方做了一份應援指南。</p>
+          </div>
+        </li>
+        <li>
+          <canvas data-pose="pride" aria-hidden="true"></canvas>
+          <div>
+            <h3><time datetime="2026-07-26">2026.7.26</time>一歲生日</h3>
+            <p>園裡展出世界各地寄來的 2500 多則祝福。</p>
+          </div>
+        </li>
+        <li>
+          <canvas data-pose="prun" aria-hidden="true"></canvas>
+          <div>
+            <h3><time datetime="2026-09-19">2026.9.19</time>變成郵票</h3>
+            <p>他的紀念郵票在園裡先開賣。</p>
+          </div>
+        </li>
+        <li>
+          <canvas data-pose="ppush" aria-hidden="true"></canvas>
+          <div>
+            <h3><time datetime="2026-11-05">2026.11.5</time>入選流行語</h3>
+            <p>「パンチくん」成為日本 2026 年新語・流行語大賞的 30 個候選詞之一。</p>
+          </div>
+        </li>
+        <li>
+          <canvas data-pose="psit" aria-hidden="true"></canvas>
+          <div>
+            <h3><time datetime="2026-11-26">2026.11.26</time>有了自己的書</h3>
+            <p>《がんばれ パンチ 子ザルの成長物語》上市。</p>
+          </div>
+        </li>
+        <li>
+          <canvas data-pose="pnap" aria-hidden="true"></canvas>
+          <div>
+            <h3><time datetime="2026-12-11">2026.12.11</time>離開</h3>
+            <p>12 月 9 日起吃不下東西、拉肚子，園方隔離治療。11 日中午 12:10，在園裡的動物醫院離開，1 歲 4 個月。死因園方還在調查。</p>
+          </div>
+        </li>
+      </ol>
+      <p class="source">整理到 2026 年 12 月 25 日。資料來源：<a href="https://www.city.ichikawa.lg.jp/site/zoo/98255.html" target="_blank" rel="noopener">園方的公告</a>、<a href="https://www.city.ichikawa.lg.jp/site/zoo/54018.html" target="_blank" rel="noopener">園方的應援指南</a>、<a href="https://x.com/ichikawa_zoo/status/2019304990565904830" target="_blank" rel="noopener">園方的 X</a>、<a href="https://zoobabies.jp/babies/%E3%83%91%E3%83%B3%E3%83%81-%E3%83%8B%E3%83%9B%E3%83%B3%E3%82%B6%E3%83%AB-%E5%B8%82%E5%B7%9D%E5%B8%82%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92/" target="_blank" rel="noopener">どうベビ</a>、<a href="https://www.oricon.co.jp/news/2470229/full/" target="_blank" rel="noopener">ORICON NEWS</a>、<a href="https://news.infoseek.co.jp/amp/article/nikkansports_202612110001346/" target="_blank" rel="noopener">日刊スポーツ</a>。</p>
+    </div>
+  </dialog>
+
   <dialog class="bevel" id="about" aria-labelledby="about-title">
     <header><h2 id="about-title">關於</h2><button class="btn" data-close aria-label="關閉">×</button></header>
     <div class="body">
       <p>パンチ是日本市川市動植物園的猴子，2025 年 7 月出生，2026 年 12 月離開。他總是拖著橘色的娃娃，把牠當成媽媽。</p>
-      <p>碰他一下，他會停下來看你。手機可以左右滑，看整座猿山。</p>
+      <p>碰他一下，他會停下來看你。手機可以左右滑，看整座猴山。</p>
       <p>每天 11:00 和 14:00（台灣時間），飼育員會出來餵食。</p>
+      <p>Chrome 套件只在你的電腦上執行，不收集任何使用者資料。這個網頁也沒有放追蹤或統計。</p>
       <p>這是非官方作品，和市川市動植物園無關，不收費也不募款。想幫忙園裡的動物，請看<a href="https://www.city.ichikawa.lg.jp/site/zoo/54018.html" target="_blank" rel="noopener">園方的公告</a>。</p>
       <p><a class="btn" href="https://github.com/illustra9527/punch-monkey" target="_blank" rel="noopener">GitHub</a></p>
     </div>

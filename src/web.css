@@ -35,6 +35,14 @@ dialog header .btn { width: 34px; height: 32px; padding: 0 }
 .body section + section { margin-top: 22px }
 .body ol { padding-left: 26px }
 .body li + li { margin-top: 5px }
+/* 年表：每件事旁邊一張小相片，草地的高度對齊パンチ的腳 */
+.body .history { display: grid; gap: 18px; padding: 0; list-style: none }
+.history li { display: grid; grid-template-columns: 100px 1fr; gap: 14px; margin: 0 }
+.history canvas { width: 100px; padding: 6px; background: linear-gradient(#9cc8f8 68%, #4c9a1f 68%); box-shadow: inset 1px 1px var(--lo), inset -1px -1px var(--hi), inset 2px 2px #000, inset -2px -2px var(--mid); image-rendering: pixelated }
+.history h3 { display: flex; flex-wrap: wrap; column-gap: 12px; padding: 0; border: 0; box-shadow: none }
+.history h3 + p { margin-top: 2px }
+.history time { color: var(--navy) }
+.source { margin-top: 20px }
 code { padding: 1px 6px; background: #fff; font: inherit; -webkit-user-select: all; user-select: all }
 /* 用手指操作的裝置，手機的做法排前面 */
 @media (pointer: coarse) {
