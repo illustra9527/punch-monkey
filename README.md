@@ -20,7 +20,7 @@
 
 Windows 和 Mac 都可以用。
 
-![套件裝好後，パンチ在網頁底部](docs/chrome.png)
+![套件裝好後，パンチ在 Google 首頁的底部走動](docs/chrome.png)
 
 1. [下載 Chrome 套件](https://illustra9527.github.io/punch-monkey/punch-monkey-chrome.zip)，解壓縮。資料夾之後不能刪，找個固定的地方放。
 2. 在網址列輸入 `chrome://extensions`
