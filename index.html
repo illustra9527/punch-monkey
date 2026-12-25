@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>パンチ的猿山</title>
+  <meta name="description" content="小猴子パンチ拖著娃娃走路、趴在牠身上睡、推橘球、撿樹枝。電腦和手機都能看，也可以裝到 Chrome，讓他在你打開的網頁上走動。">
+  <meta name="theme-color" content="#1f5fd0">
+  <meta property="og:title" content="パンチ的猿山">
+  <meta property="og:description" content="小猴子パンチ和他的娃娃。電腦和手機都能看，也可以裝到 Chrome。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:url" content="https://illustra9527.github.io/punch-monkey/">
+  <meta property="og:image" content="https://illustra9527.github.io/punch-monkey/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://illustra9527.github.io/punch-monkey/">
+  <link rel="icon" type="image/png" href="./icon-32.png">
+  <link rel="apple-touch-icon" href="./icon-180.png">
+  <link rel="manifest" href="./app.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="パンチ">
+  <link rel="stylesheet" href="./src/web.css">
+  <script type="module" src="./src/web.ts"></script>
+</head>
+<body>
+  <main class="view" id="view">
+    <div class="world">
+      <canvas id="zoo" aria-hidden="true"></canvas>
+      <button class="punch" id="punch" aria-label="日本猴子パンチ" hidden></button>
+    </div>
+  </main>
+  <div class="title">
+    <h1>パンチ的猿山</h1>
+    <p>非官方的紀念作品</p>
+  </div>
+  <nav class="bar bevel">
+    <button class="btn" data-open="install">裝起來</button>
+    <button class="btn" data-open="about">關於</button>
+  </nav>
+
+  <dialog class="bevel" id="install" aria-labelledby="install-title">
+    <header><h2 id="install-title">裝起來</h2><button class="btn" data-close aria-label="關閉">×</button></header>
+    <div class="body">
+      <section class="pc">
+        <h3>電腦的 Chrome</h3>
+        <p>裝好後，パンチ會在你打開的每個網頁底部走動。Windows 和 Mac 都可以用。</p>
+        <p><a class="btn" href="./punch-monkey-chrome.zip" download>下載 Chrome 套件</a></p>
+        <ol>
+          <li>把下載的檔案解壓縮。資料夾之後不能刪，找個固定的地方放。</li>
+          <li>在網址列輸入 <code>chrome://extensions</code></li>
+          <li>打開右上角的「開發人員模式」。</li>
+          <li>按「載入未封裝項目」，選剛才解壓縮的資料夾。</li>
+          <li>重新整理已經開著的網頁，他就出現了。</li>
+        </ol>
+      </section>
+      <section class="phone">
+        <h3>手機</h3>
+        <p>把這個網頁放到主畫面，點圖示就能看他。</p>
+        <p>iPhone：用 Safari 打開，按分享，選「加入主畫面」。</p>
+        <p>Android：用 Chrome 打開，按右上角的選單，選「加到主畫面」。</p>
+      </section>
+    </div>
+  </dialog>
+
+  <dialog class="bevel" id="about" aria-labelledby="about-title">
+    <header><h2 id="about-title">關於</h2><button class="btn" data-close aria-label="關閉">×</button></header>
+    <div class="body">
+      <p>パンチ是日本市川市動植物園的猴子，2025 年 7 月出生，2026 年 12 月離開。他總是拖著橘色的娃娃，把牠當成媽媽。</p>
+      <p>碰他一下，他會停下來看你。手機可以左右滑，看整座猿山。</p>
+      <p>每天 11:00 和 14:00（台灣時間），飼育員會出來餵食。</p>
+      <p>這是非官方作品，和市川市動植物園無關，不收費也不募款。想幫忙園裡的動物，請看<a href="https://www.city.ichikawa.lg.jp/site/zoo/54018.html" target="_blank" rel="noopener">園方的公告</a>。</p>
+      <p><a class="btn" href="https://github.com/illustra9527/punch-monkey" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,4 @@
+node_modules
+dist
+dist-chrome
+.DS_Store

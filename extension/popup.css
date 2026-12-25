@@ -1,0 +1,15 @@
+@import "../src/base.css";
+body { width: 300px; padding: 14px; background: var(--face) }
+body > * + * { margin-top: 12px }
+h1 { display: flex; align-items: center; gap: 10px }
+h1 img { image-rendering: pixelated }
+label { display: flex; align-items: center; gap: 10px; padding: 4px 0; cursor: pointer }
+input { appearance: none; flex: none; width: 20px; height: 20px; margin: 0; background: #fff; box-shadow: inset 1px 1px var(--lo), inset -1px -1px var(--hi), inset 2px 2px #000, inset -2px -2px var(--mid); cursor: pointer }
+input[type="radio"] { border-radius: 50% }
+input:checked { background: radial-gradient(circle, #111 4px, #fff 4.5px) }
+input[type="checkbox"]:checked { background: linear-gradient(#111, #111) center / 8px 8px no-repeat #fff }
+input:focus-visible { outline: 1px dotted #000; outline-offset: 2px }
+fieldset { margin: 12px 0 0; padding: 4px 12px 8px; border: 1px solid var(--lo); box-shadow: 1px 1px var(--hi), inset 1px 1px var(--hi) }
+fieldset:disabled { color: #6a6a6a }
+.links { display: flex; gap: 18px }
+.small { color: #3d3d3d }

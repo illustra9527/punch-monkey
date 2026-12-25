@@ -1,0 +1,17 @@
+{
+  "name": "punch-monkey",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "art": "node tools/zoo.mjs && node tools/wallpaper.mjs && node tools/icon.mjs",
+    "build": "node tools/font.mjs && tsc && vite build && node tools/pack.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "subset-font": "^2.10.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

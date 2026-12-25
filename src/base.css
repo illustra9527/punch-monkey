@@ -1,0 +1,11 @@
+/* 字型是俐方體 11 號，大小用 12 的倍數或 18 才會清楚 */
+@font-face { font-family: Cubic; src: url(./font/page.woff2) format("woff2"); font-display: swap }
+:root { --face: #c6c6c6; --hi: #fff; --mid: #dfdfdf; --lo: #808080; --navy: #0a1a80 }
+* { box-sizing: border-box }
+body { margin: 0; color: #111; font: 18px/1.5 Cubic, "PingFang TC", "Microsoft JhengHei", sans-serif; -webkit-font-smoothing: none }
+h1, h2, h3, p, ol { margin: 0; padding: 0; font-size: 18px; font-weight: 400 }
+a { color: var(--navy) }
+.bevel, .btn { background: var(--face); box-shadow: inset -1px -1px #000, inset 1px 1px var(--hi), inset -2px -2px var(--lo), inset 2px 2px var(--mid) }
+.btn { display: inline-block; padding: 7px 18px; border: 0; color: #111; font: inherit; line-height: 1.4; text-decoration: none; white-space: nowrap; cursor: pointer }
+.btn:active { box-shadow: inset 1px 1px #000, inset -1px -1px var(--hi), inset 2px 2px var(--lo) }
+.btn:focus-visible { outline: 1px dotted #000; outline-offset: -5px }

@@ -1,0 +1,5 @@
+/* 加 !important 才不會被網頁自己的樣式改掉 */
+:host { all: initial !important; position: fixed !important; inset: auto 0 0 !important; height: 0 !important; z-index: 2147483647 !important; pointer-events: none !important }
+canvas { position: absolute; left: 0; bottom: 0; image-rendering: pixelated }
+.sky { position: absolute; left: 0; bottom: 0 }
+@media print { :host { display: none !important } }

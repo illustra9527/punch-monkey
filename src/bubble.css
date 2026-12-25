@@ -1,0 +1,11 @@
+.bubble {
+  position: absolute; left: 0; bottom: 0; width: max-content; padding: 9px 14px; background: #fff; color: #111; white-space: nowrap; pointer-events: none;
+  font: 18px/1.4 Cubic, "PingFang TC", "Microsoft JhengHei", sans-serif; -webkit-font-smoothing: none;
+  box-shadow: 0 -3px #1b1b1b, 0 3px #1b1b1b, -3px 0 #1b1b1b, 3px 0 #1b1b1b;
+}
+.bubble::after {
+  content: ""; position: absolute; left: var(--tip, 50%); top: 100%; width: 15px; height: 12px; margin-left: -7px;
+  background: linear-gradient(#fff, #fff) 3px 0 / 9px 3px, linear-gradient(#fff, #fff) 6px 3px / 3px 3px, linear-gradient(#1b1b1b, #1b1b1b) 0 0 / 15px 6px, linear-gradient(#1b1b1b, #1b1b1b) 3px 6px / 9px 3px, linear-gradient(#1b1b1b, #1b1b1b) 6px 9px / 3px 3px;
+  background-repeat: no-repeat;
+}
+.bubble[hidden] { display: none }

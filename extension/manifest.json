@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "パンチ的猿山",
+  "version": "0.0.0",
+  "description": "讓小猴子パンチ拖著娃娃，在你打開的網頁底部走動。非官方的紀念作品。",
+  "homepage_url": "https://illustra9527.github.io/punch-monkey/",
+  "icons": { "16": "icon-16.png", "32": "icon-32.png", "48": "icon-48.png", "128": "icon-128.png" },
+  "action": { "default_popup": "popup.html", "default_title": "パンチ的猿山", "default_icon": { "16": "icon-16.png", "32": "icon-32.png" } },
+  "permissions": ["storage"],
+  "content_scripts": [{ "matches": ["http://*/*", "https://*/*"], "js": ["content.js"], "run_at": "document_idle" }]
+}

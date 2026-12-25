@@ -1,0 +1,13 @@
+{
+  "name": "パンチ的猿山",
+  "short_name": "パンチ",
+  "lang": "zh-Hant-TW",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#5c9bee",
+  "theme_color": "#1f5fd0",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
