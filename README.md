@@ -2,7 +2,7 @@
 
 小猴子パンチ拖著娃娃走路、趴在牠身上睡、躲進水泥塊、撿樹枝、推橘球。每一格都是程式畫的像素圖。
 
-[打開網頁版](https://illustra9527.github.io/punch-monkey/)　[看年表](https://illustra9527.github.io/punch-monkey/#history)　[下載 Chrome 套件](https://illustra9527.github.io/punch-monkey/punch-monkey-chrome.zip)
+[打開網頁版](https://illustra9527.github.io/punch-monkey/)　[看年表](https://illustra9527.github.io/punch-monkey/#history)　[下載 Chrome 套件](https://github.com/illustra9527/punch-monkey/releases/latest/download/punch-monkey-chrome.zip)
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Canvas](https://img.shields.io/badge/Canvas%202D-E34F26?logo=html5&logoColor=white) ![Chrome Extension](https://img.shields.io/badge/Chrome%20Extension-MV3-4285F4?logo=googlechrome&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?logo=githubpages&logoColor=white)
 
@@ -22,7 +22,7 @@ Windows 和 Mac 都可以用。
 
 ![套件裝好後，パンチ在 Google 首頁的底部走動](docs/google.png)
 
-1. [下載 Chrome 套件](https://illustra9527.github.io/punch-monkey/punch-monkey-chrome.zip)，解壓縮。資料夾之後不能刪，找個固定的地方放。
+1. [下載 Chrome 套件](https://github.com/illustra9527/punch-monkey/releases/latest/download/punch-monkey-chrome.zip)，解壓縮。資料夾之後不能刪，找個固定的地方放。
 2. 在網址列輸入 `chrome://extensions`
 3. 打開右上角的「開發人員模式」。
 4. 按「載入未封裝項目」，選剛才解壓縮的資料夾。
